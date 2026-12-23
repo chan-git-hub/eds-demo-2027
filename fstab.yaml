@@ -1,0 +1,5 @@
+mountpoints:
+  /:
+    url: "https://author-p100070-e1109583.adobeaemcloud.com/bin/franklin.delivery/chan-git-hub/eds-demo-2027/main"
+    type: "markup"
+    suffix: ".html"
