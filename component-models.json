@@ -209,7 +209,7 @@
         "component": "text",
         "valueType": "string",
         "name": "imageAlt",
-        "label": "Alt",
+        "label": "Alt Image Text",
         "value": ""
       },
       {
